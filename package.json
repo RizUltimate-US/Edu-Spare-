@@ -1,0 +1,9 @@
+{
+  "name": "edu-spare",
+  "version": "1.0.0",
+  "description": "EDU-SPARE: AI-powered educational management platform",
+  "private": true,
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.4"
+  }
+}

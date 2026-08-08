@@ -1,0 +1,19 @@
+[build]
+  publish = "public"
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
+
+# Redirect all /api/* calls to serverless functions
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/:splat"
+  status = 200
+
+# Single-page-ish fallback isn't needed since we use static multi-page HTML,
+# but keep 404 pointing somewhere sensible.
+[[redirects]]
+  from = "/*"
+  to = "/404.html"
+  status = 404
